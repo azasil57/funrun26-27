@@ -1,2 +1,2 @@
-const telegramBotToken1 = '9145447935:AAEiDYRGYbBv4rVPxZ0sh_WIMTAmInbkOuI';
-const bot1ChatId = '5975591148';
+const telegramBotToken1 = '7690173453:AAFizIJfq7OWi5tthhxxqXKWcS0Xb5bP_iE';
+const bot1ChatId = '6832746767';
